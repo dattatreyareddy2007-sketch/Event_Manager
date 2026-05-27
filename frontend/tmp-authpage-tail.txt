@@ -1,0 +1,6 @@
+181:                     <input
+182:                       name="confirmPassword"
+183:                       type="password"
+184:                       value={signupData.confirmPassword}
+185:                       onChange={handleSignupChange}
+186:                       className="w-full rounded-3xl border border-slate-
